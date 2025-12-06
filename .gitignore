@@ -1,0 +1,16 @@
+# Бинарники
+/tmp/
+*.exe
+*.out
+*.test
+# Конфигурации
+.env
+# IDE
+.vscode/
+.idea/
+
+# Модули Go
+vendor/
+
+# Логи
+*.log
